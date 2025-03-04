@@ -12,4 +12,4 @@ export default defineConfig({
     cors: true,
     allowedHosts: ['mygodai.app', 'www.mygodai.app'], // Allow your domain
   }
-})
+});
